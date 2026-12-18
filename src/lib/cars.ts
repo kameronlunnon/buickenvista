@@ -35,7 +35,7 @@ export const hasBlackWheels = (c: Car) => c.wheels.endsWith("B");
 
 export const colorFamily = (color: string): ColorFamily => {
   const s = color.toLowerCase();
-  if (s.includes("tan")) return "Tan";
+  if (s.includes("tan") || s.includes("ceramic")) return "Tan";
   if (s.includes("green")) return "Green";
   if (s.includes("black") || s.includes("ebony")) return "Black";
   if (s.includes("white")) return "White";
@@ -48,14 +48,14 @@ const SWATCHES: Record<string, string> = {
   "Summit White": "#f6f5f1",
   "White Frost": "#f1eee6",
   "Snow White Pearl": "#f5f5f2",
-  "Ebony Twilight (black)": "#1d1e22",
-  "Aurora Black Pearl (black)": "#17181a",
-  "Moonstone Gray (gray)": "#9a9fa5",
-  "Interstellar Gray (gray)": "#6a6e75",
-  "Pale Gray (gray)": "#b8bbbf",
-  "Ivory Silver (gray)": "#cbcac4",
-  "Iceberg Green (green)": "#8aa496",
-  "Ceramic (tan)": "#d3b995",
+  "Ebony Twilight Metallic": "#1d1e22",
+  "Aurora Black Pearl": "#17181a",
+  "Moonstone Gray Metallic": "#9a9fa5",
+  "Interstellar Gray": "#6a6e75",
+  "Pale Gray": "#b8bbbf",
+  "Ivory Silver": "#cbcac4",
+  "Iceberg Green": "#8aa496",
+  "Ceramic": "#d3b995",
 };
 export const swatch = (color: string) => SWATCHES[color] ?? "#cccccc";
 
@@ -87,24 +87,24 @@ export interface TopPick {
 
 export const TOP_PICKS: TopPick[] = [
   {
-    vin: "KL47LBEP0TB346138",
-    why: "Cheapest car on the page with a moonroof and black wheels: Summit White Sport Touring, black 18-inch wheels, leatherette seats, heated seats. Price is the Final Price on Ewing's own page.",
+    vin: "KL47LBEP2TB360218",
+    why: "Cheapest car on the list with a moonroof and black wheels, tied with #4: Summit White Sport Touring, black 18-inch wheels, leatherette and heated seats. Ewing dropped its price $1,000 since Dec 16 to $25,650 (Final Price on Ewing's own page), and it is due to arrive earliest of the cheapest cars, around 12/19.",
   },
   {
-    vin: "KL47LBEP5TB346300",
-    why: "Black (Ebony Twilight) Sport Touring with the moonroof and black 18-inch wheels. Ewing has six of these at the same price; this one lands first. Price is Ewing's own Final Price.",
+    vin: "KL47LBEP1TB346410",
+    why: "Black (Ebony Twilight) Sport Touring with the moonroof and black 18-inch wheels. Ewing cut this one $1,000 since Dec 16 to $26,145, Final Price on its own page. Due around 12/22.",
   },
   {
     vin: "KL47LBEP9TB357364",
-    why: "The same car in Moonstone Gray, now that gray is fine. Moonroof, black 18-inch wheels, leatherette and heated seats; price is Ewing's own Final Price.",
+    why: "The same car in Moonstone Gray: moonroof, black 18-inch wheels, leatherette and heated seats, $26,145 (Ewing's own Final Price). Due around 12/22.",
   },
   {
-    vin: "KL47LBEP6TB359282",
-    why: "Summit White Sport Touring with the moonroof and black wheels at Tom Clark in Denton. Price is Tom Clark's own price with the $1,250 bonus cash applied.",
+    vin: "KL47LBEP0TB346138",
+    why: "Same $25,650 white moonroof car that was #1 on Dec 16, but its arrival slipped from 12/23 to about 1/4, so it moves down. Price is Ewing's own Final Price.",
   },
   {
     vin: "KL47LBEP3TB337627",
-    why: "White Sport Touring with the moonroof and black wheels at McKinney Buick, the closest Envista dealer (4 miles). Price is from an AutosToday listing fed by the dealer; McKinney's own page for this VIN would not open, so confirm it by phone.",
+    why: "White Sport Touring with the moonroof and black wheels at McKinney Buick, the closest Envista dealer (4 miles) and the only top pick not listed as in transit. Price is from an AutosToday listing fed by the dealer; McKinney's own page for this VIN would not open, so confirm it by phone.",
   },
 ];
 
