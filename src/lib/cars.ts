@@ -88,23 +88,23 @@ export interface TopPick {
 export const TOP_PICKS: TopPick[] = [
   {
     vin: "KL47LBEP2TB360218",
-    why: "Cheapest car on the list with a moonroof and black wheels, tied with #4: Summit White Sport Touring, black 18-inch wheels, leatherette and heated seats at $25,650 (Final Price on Ewing's own page). Its arrival slipped from 12/19 to about 12/23, still tied for earliest among the cheapest Ewing cars.",
+    why: "Cheapest car on the list with a moonroof and black wheels, tied with #4: Summit White Sport Touring, black 18-inch wheels, leatherette and heated seats at $25,650 (Final Price on Ewing's own page). Estimated arrival remains about 12/23, tied for earliest among the cheapest Ewing cars.",
   },
   {
     vin: "KL47LBEP1TB346410",
-    why: "Black (Ebony Twilight) Sport Touring with the moonroof and black 18-inch wheels at $26,145 (Final Price on Ewing's own page). Due around 12/23 (slipped 1 day from 12/22).",
+    why: "Black (Ebony Twilight) Sport Touring with the moonroof and black 18-inch wheels at $26,145 (Final Price on Ewing's own page). Due around 12/23.",
   },
   {
     vin: "KL47LBEP9TB357364",
-    why: "The same car in Moonstone Gray: moonroof, black 18-inch wheels, leatherette and heated seats, $26,145 (Ewing's own Final Price). Due around 12/23 (slipped 1 day from 12/22).",
+    why: "The same car in Moonstone Gray: moonroof, black 18-inch wheels, leatherette and heated seats, $26,145 (Ewing's own Final Price). Due around 12/23.",
   },
   {
     vin: "KL47LBEP0TB346138",
-    why: "Tied with #1 at $25,650 for a Summit White moonroof Sport Touring with black 18-inch wheels (Ewing's own Final Price). Its estimated arrival moved 5 days earlier from 1/4 to about 12/30.",
+    why: "Tied with #1 at $25,650 for a Summit White moonroof Sport Touring with black 18-inch wheels (Ewing's own Final Price). Estimated arrival remains about 12/30.",
   },
   {
     vin: "KL47LBEP3TB337627",
-    why: "White Sport Touring with the moonroof and black wheels at McKinney Buick, the closest Envista dealer (4 miles) and the cheapest on-lot Envista with a moonroof and black wheels. Price ($26,600) is from an AutosToday listing fed by the dealer; McKinney's own page for this VIN would not open, so confirm it by phone.",
+    why: "White Sport Touring with the moonroof and black wheels at McKinney Buick, the closest Envista dealer (4 miles) and the cheapest on-lot Envista with a moonroof and black wheels. Price ($26,600) is from an AutosToday listing fed by the dealer; McKinney's own page for this VIN would not open, so confirm it by phone. (Ewing's Summit White moonroof ST KL47LBEP0TB337648 also just arrived on lot at $26,650 dealer-confirmed Final Price — only $50 more.)",
   },
 ];
 
