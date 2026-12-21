@@ -377,7 +377,7 @@
   "stock": "TB357364",
   "priceSource": "dealer",
   "thirdPartyUrl": null,
-  "note": "In transit, est. 12/23"
+  "note": "In transit, est. 12/28"
  },
  {
   "model": "Envista",
@@ -538,26 +538,6 @@
   "priceSource": "thirdparty",
   "thirdPartyUrl": "https://www.autostoday.com/cars-for-sale/new-cars/listing/KL47LBEP7TB347657/2026-buick-envista-sport-touring-mckinney-tx",
   "note": null
- },
- {
-  "model": "Envista",
-  "year": 2026,
-  "trim": "Sport Touring",
-  "color": "Ebony Twilight Metallic",
-  "wheels": "18\"B",
-  "sunroof": false,
-  "msrp": 31174,
-  "price": 26599,
-  "dealer": "McKinney Buick GMC",
-  "city": "McKinney",
-  "miles": 4,
-  "dealerUrl": "https://www.mckinneybuickgmc.com/new-inventory/index.htm?search=KL47LBEP1TB350313",
-  "dealerCarPage": false,
-  "vin": "KL47LBEP1TB350313",
-  "stock": "TB350313",
-  "priceSource": "thirdparty",
-  "thirdPartyUrl": "https://www.autostoday.com/cars-for-sale/new-cars/listing/KL47LBEP1TB350313/2026-buick-envista-sport-touring-mckinney-tx",
-  "note": ""
  },
  {
   "model": "Envista",
@@ -797,7 +777,7 @@
   "stock": "TB364855",
   "priceSource": "dealer",
   "thirdPartyUrl": null,
-  "note": "In transit"
+  "note": null
  },
  {
   "model": "Envista",
@@ -1137,7 +1117,7 @@
   "stock": "TB352164",
   "priceSource": "truecar",
   "thirdPartyUrl": null,
-  "note": null
+  "note": "In transit"
  },
  {
   "model": "Envista",
@@ -1243,26 +1223,6 @@
   "model": "Envista",
   "year": 2026,
   "trim": "Sport Touring",
-  "color": "Ebony Twilight Metallic",
-  "wheels": "18\"B",
-  "sunroof": true,
-  "msrp": 31670,
-  "price": 28345,
-  "dealer": "McKinney Buick GMC",
-  "city": "McKinney",
-  "miles": 4,
-  "dealerUrl": "https://www.mckinneybuickgmc.com/new-inventory/index.htm?search=KL47LBEP0TB357883",
-  "dealerCarPage": false,
-  "vin": "KL47LBEP0TB357883",
-  "stock": "TB357883",
-  "priceSource": "truecar",
-  "thirdPartyUrl": null,
-  "note": null
- },
- {
-  "model": "Envista",
-  "year": 2026,
-  "trim": "Sport Touring",
   "color": "Summit White",
   "wheels": "19\"B",
   "sunroof": true,
@@ -1287,7 +1247,7 @@
   "wheels": "19\"N",
   "sunroof": true,
   "msrp": 32885,
-  "price": 28360,
+  "price": 27360,
   "dealer": "Ewing Buick GMC",
   "city": "Plano",
   "miles": 7,
@@ -2487,7 +2447,7 @@
   "wheels": "18\"B",
   "sunroof": false,
   "msrp": 30685,
-  "price": 30920,
+  "price": 30570,
   "dealer": "Huffines Kia McKinney",
   "city": "McKinney",
   "miles": 4,
@@ -2518,26 +2478,6 @@
   "priceSource": "dealer",
   "thirdPartyUrl": null,
   "note": "$288 doc fee"
- },
- {
-  "model": "Seltos",
-  "year": 2027,
-  "trim": "EX FWD",
-  "color": "Aurora Black Pearl",
-  "wheels": "18\"M",
-  "sunroof": true,
-  "msrp": 31770,
-  "price": 31042,
-  "dealer": "Kia of Frisco",
-  "city": "Frisco",
-  "miles": 2,
-  "dealerUrl": "https://www.kiaoffrisco.com/new/Kia/2027-Kia-Seltos-13f196f2ac185510e4eeadeeef43a7b2.htm",
-  "dealerCarPage": true,
-  "vin": "KNDEC3D33V5029635",
-  "stock": "V5029635",
-  "priceSource": "dealer",
-  "thirdPartyUrl": null,
-  "note": null
  },
  {
   "model": "Seltos",
@@ -2597,26 +2537,6 @@
   "stock": "011383",
   "priceSource": "truecar",
   "thirdPartyUrl": "https://www.jdpower.com/inventory/2027/kia/seltos/ft.-worth-tx/kndedcd34v5011383?dealercode=86811",
-  "note": null
- },
- {
-  "model": "Seltos",
-  "year": 2027,
-  "trim": "X-Line S AWD",
-  "color": "Aurora Black Pearl",
-  "wheels": "18\"B",
-  "sunroof": false,
-  "msrp": 30985,
-  "price": 31210,
-  "dealer": "Moritz Kia Alliance",
-  "city": "Ft. Worth",
-  "miles": 36,
-  "dealerUrl": "https://www.moritzkiaalliance.com/",
-  "dealerCarPage": false,
-  "vin": "KNDEDCD33V5038252",
-  "stock": "038252",
-  "priceSource": "truecar",
-  "thirdPartyUrl": "https://www.jdpower.com/inventory/2027/kia/seltos/ft.-worth-tx/kndedcd33v5038252?dealercode=86811",
   "note": null
  },
  {
@@ -2857,26 +2777,6 @@
   "stock": "V5030810",
   "priceSource": "dealer",
   "thirdPartyUrl": null,
-  "note": null
- },
- {
-  "model": "Seltos",
-  "year": 2027,
-  "trim": "EX AWD",
-  "color": "Iceberg Green",
-  "wheels": "18\"M",
-  "sunroof": false,
-  "msrp": 31805,
-  "price": 32030,
-  "dealer": "Moritz Kia Alliance",
-  "city": "Ft. Worth",
-  "miles": 36,
-  "dealerUrl": "https://www.moritzkiaalliance.com/viewdetails/new/kndeccd32v7030716/2027-kia-seltos-sport-utility",
-  "dealerCarPage": true,
-  "vin": "KNDECCD32V7030716",
-  "stock": "030716",
-  "priceSource": "truecar",
-  "thirdPartyUrl": "https://www.jdpower.com/inventory/2027/kia/seltos/ft.-worth-tx/kndeccd32v7030716?dealercode=86811",
   "note": null
  },
  {

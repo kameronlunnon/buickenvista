@@ -96,7 +96,7 @@ export const TOP_PICKS: TopPick[] = [
   },
   {
     vin: "KL47LBEP9TB357364",
-    why: "The same car in Moonstone Gray: moonroof, black 18-inch wheels, leatherette and heated seats, $26,145 (Ewing's own Final Price). Due around 12/23.",
+    why: "The same car in Moonstone Gray: moonroof, black 18-inch wheels, leatherette and heated seats, $26,145 (Ewing's own Final Price). Due around 12/28.",
   },
   {
     vin: "KL47LBEP0TB346138",
