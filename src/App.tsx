@@ -137,7 +137,7 @@ export default function App() {
           </h1>
           <p className="lede">
             {total} brand-new SUVs at {dealerCount} North Texas dealers, all within {maxMiles} miles of Frisco. Browse, save
-            your favorites, and compare them side by side. Prices checked December 22, 2026.
+            your favorites, and compare them side by side. Prices checked December 23, 2026.
           </p>
           <ul className="stats">
             <li>
@@ -332,12 +332,12 @@ export default function App() {
               powertrain warranty is 10 years/100,000 miles; Buick's is 5 years/60,000 miles.
             </li>
             <li>
-              Prices and stock change daily. This is a full pass of TrueCar listings and dealer websites from December 22,
+              Prices and stock change daily. This is a full pass of TrueCar listings and dealer websites from December 23,
               2026. Cars listed after that, or listed by a dealer but not on TrueCar, aren't included.
             </li>
           </ul>
           <p className="muted">
-            Prices last checked December 22, 2026. Est. out-the-door prices are estimates, not dealer quotes. Your saved cars
+            Prices last checked December 23, 2026. Est. out-the-door prices are estimates, not dealer quotes. Your saved cars
             are stored only in this browser.
           </p>
         </footer>
